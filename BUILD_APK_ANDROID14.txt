@@ -1,0 +1,26 @@
+LIVE STREAM PRO — BUILD APK ANDROID 14+
+
+Project requirement:
+- minSdk 34 (Android 14)
+- compileSdk 35 / targetSdk 35
+- JDK 17
+- Gradle 8.9
+
+Build command (from project folder):
+  gradle assembleDebug
+
+Output:
+  app/build/outputs/apk/debug/app-debug.apk
+
+Cloud build option:
+1. Upload/extract this project into a GitHub repository.
+2. Open Actions > Build Android APK > Run workflow.
+3. Wait for the workflow to finish successfully.
+4. Open the workflow run's Artifacts and download live-stream-pro-android-debug-apk.
+5. Extract app-debug.apk and install on an Android 14+ phone. Allow installation from that source when Android asks.
+
+This is a DEBUG APK and is not Play Store signed. This project is a functional UI/demo only:
+- TikTok LIVE event ingestion (real comments/joins/gifts) is not connected.
+- YouTube Music opens search results; it does not provide automatic playback control.
+- Gift authorization is simulated in the demo UI.
+Do not treat the build as a production-ready live bot.
